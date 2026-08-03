@@ -1,0 +1,326 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sns', 'Helvetica Neue', sans-serif;
+    color: #1e293b;
+    background: #f8fafc;
+    line-height: 1.5;
+}
+.header{
+    background-color: white;
+    padding: 2rem 1.5rem;
+    border-bottom:1px solid #e3e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header h1{
+    font-size: 1.5rem;
+    font-weight:600;
+    color: #1e293b ;
+}
+.header-controls{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+.dropdown{
+    position: relative;
+    border: 1px solid #d1d5db;
+    padding: 0.5rem 1rem;
+    border-radius: 0.875rem;
+    cursor: pointer;
+    
+}
+.date-picker{
+    border: 1px solid #d1d5db;
+    padding: 0.5rem 1rem;
+    border-radius: 0.875rem;
+}
+.export-btn{
+    border: 1px solid #d1d5db;
+    padding: 0.5rem 1rem;
+    border-radius: 0.875rem;
+    color: white;
+    background-color: orangered;
+}
+.main-content{
+    padding: 2rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+   
+}
+.dashboard-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 350px;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.card{
+    background: white;
+    border-radius: 0.875rem;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.card-title{
+    font-size: 1rem;
+    font-weight: 600;
+    color: #374151;
+}
+.card-menu{
+    border: none;
+    background: none;
+    color: #9ca3af;
+    cursor: pointer;
+    padding: 0.25rem;
+}
+.amount{
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+.change{
+    font-size: 0.875rem;
+    color: rgb(117, 198, 117);
+    display: flex;
+    gap: 0.25rem;
+}
+.my-card{
+    background: linear-gradient(135deg,#059669,#10b981);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+.card-chip{
+    width: 32px;
+    height: 24px;
+    background-color: #fbbf24;
+    border-radius: 4px;
+    margin-bottom: 32px;
+    position: relative;
+}
+.card-chip::after{
+    content: '';
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    right: 4px;
+    bottom: 4px;
+    background-color: #92400e;
+}
+.card-number{
+    font-size: 1.25rem;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 0.875rem;
+    letter-spacing: 0.1rem;
+}
+.card-logo{
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    display: flex;
+    gap: -8px;
+}
+.card-logo-circle{
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+}
+.logo-red{
+    background-color: #ef4444;
+}
+.logo-orange{
+    background-color: #f59e0b;
+    margin-left: -8px;
+}
+.spending-section{
+    margin-top: 2rem;
+}
+.spending-limit{
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1e293b;
+}
+.spending-used{
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+    color: #6b7280;
+}
+.progress-bar{
+    height: 7px;
+    background:#f3f4f6;
+    border-radius: 3px;
+    overflow: hidden;
+}
+.progress-fill{
+    height: 100%;
+    background-color: #ea580c;
+    width: 37%;
+    border-radius: 3px;
+}
+.chart-section{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.chart-container{
+    height: 300px;
+    position: relative;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: #f8fafc;
+    border-radius: 0.5rem;
+    margin-top: 1rem;
+}
+.chart-bar{
+    width: 40px;
+    background-color: #e5e7eb;
+    border-radius: 4px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+.chart-bar.active{
+    background: linear-gradient(to top, #ea580c,#fb923c);
+}
+.chart-bar-income{
+    background-color: #10b981;
+    margin-bottom: 4px;
+    border-radius: 4px;
+}
+.chart-labels{
+    display: flex;
+    justify-content: space-between;
+}
+.expense-breakdown{
+    margin-top: 1rem;
+}
+.total-expenses{
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+.period-tabs{
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+}
+.period-tab{
+    color: #6b7280;
+    cursor: pointer;
+}
+.period-tab.active{
+    color: #1e293b;
+    font-weight: 600;
+}
+.period-amounts{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    font-size: 0.875rem;
+    color:#6b7280 ;
+}
+.period-values{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+.color-bar{
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right,#ea580c,#f59e0b,#eab308,#10b910);
+    margin-bottom: 1rem;
+}
+.expense-category{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e8eaed;
+}
+.category-info{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.catgory-dot{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+.dot-food{
+    background: #ea580c;
+}
+.dot-Entertainment{
+    background: #f59e0b;
+}
+.dot-shopping{
+    background: #eab308;
+}
+.dot-investment{
+    background: #10b910;
+}
+.filter-button{
+    border: none;
+    padding: 0.5rem 1rem;
+    display: flex;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: white;
+    gap: 7px;
+    align-items: center;
+}
+.transaction-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.transaction-table th{
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 1px solid #e5e7eb;
+    font-weight: 750;
+}
+.transaction-table td{
+    padding: 1rem;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #f3f4f6;
+}
+.Status-success{
+    background: #dcfce7;
+    color: #16a34a;
+    padding: 0.25rem 0.75rem;
+    font-weight: 600;
+}
+.Status-pending{
+    background:rgb(242, 242, 206);
+    color: rgb(168, 168, 42);
+    padding: 0.25rem 0.75rem;
+    font-weight: 600;
+}
+.Status-decline{
+    background: rgb(245, 214, 214);
+    color: rgb(175, 62, 62);
+    padding: 0.25rem 0.75rem;
+    font-weight: 600;
+}
+.action-btn{
+    border: none;
+    background:white;
+    cursor: pointer;
+}
